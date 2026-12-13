@@ -30,7 +30,7 @@
     "@openai/agents": "0.18.0",
     "ai": "7.0.112",
     "braintrust": "^3.35.0",
-    "convex": "1.46.0",
+    "convex": "1.48.0",
     "langsmith": "^0.10.5",
     "next": "16.2.9",
     "openai": "7.23.0",
